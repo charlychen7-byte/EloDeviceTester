@@ -71,7 +71,7 @@ public enum TestModule {
     SENSORS("Sensors / 传感器", "🧭", SensorsActivity.class, HardwareDetector.Feature.SENSORS),
     TOUCH("Touch / 触摸", "👆", TouchActivity.class, HardwareDetector.Feature.TOUCH),
     DISPLAY("Display / 显示", "🖥️", DisplayActivity.class, HardwareDetector.Feature.ALWAYS),
-    //DISPLAY_EXT("Display Ext / 双屏", "📺", DisplayExtActivity.class, HardwareDetector.Feature.ALWAYS),
+    DISPLAY_EXT("Display Ext / 双屏", "📺", DisplayExtActivity.class, HardwareDetector.Feature.ALWAYS),
     CASH_DRAWER("Cash Drawer / 钱箱", "💰", CashDrawerActivity.class,
             HardwareDetector.Feature.USB_HOST),
     PAYMENT("Payment / 支付", "💳", PaymentActivity.class, HardwareDetector.Feature.ALWAYS),

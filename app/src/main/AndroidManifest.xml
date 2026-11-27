@@ -2,6 +2,12 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- Android 11+ package visibility: needed to launch the Snapdragon camera app -->
+    <queries>
+        <package android:name="org.codeaurora.snapcam" />
+        <package android:name="com.qualcomm.snapcam" />
+    </queries>
+
     <!-- Vibrator -->
     <uses-permission android:name="android.permission.VIBRATE" />
 
@@ -147,6 +153,10 @@
         <activity android:name=".modules.audio.AudioActivity"
             android:screenOrientation="nosensor" />
         <activity android:name=".modules.camera.CameraActivity"
+            android:screenOrientation="nosensor" />
+        <activity android:name=".modules.camera.CameraFunctionsActivity"
+            android:screenOrientation="nosensor" />
+        <activity android:name=".modules.camera.BarcodeScanActivity"
             android:screenOrientation="nosensor" />
         <activity android:name=".modules.wifi.WifiActivity"
             android:screenOrientation="nosensor" />

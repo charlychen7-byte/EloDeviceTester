@@ -46,6 +46,9 @@ dependencies {
     implementation "androidx.camera:camera-lifecycle:$camerax"
     implementation "androidx.camera:camera-view:$camerax"
 
+    // ZXing core: pure-Java 1D/2D barcode decoding for the Camera scan test (no GMS needed)
+    implementation 'com.google.zxing:core:3.5.3'
+
     // USB-serial support for peripheral modules (PRD §3.14/§3.15), no vendor SDK
     implementation 'com.github.mik3y:usb-serial-for-android:3.7.0'
 }
